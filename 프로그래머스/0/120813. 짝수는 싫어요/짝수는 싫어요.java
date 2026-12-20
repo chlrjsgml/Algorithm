@@ -1,0 +1,18 @@
+import java.util.*;
+class Solution {
+    public int[] solution(int n) {
+        
+        int index=0;
+        int count =0;
+        for(int i=1; i<=n; i+=2){
+            count++;
+        }
+        int[] answer = new int[count];
+        for(int i=1; i<=n; i+=2){
+            answer[index] = i;
+            index++;
+        }
+        
+        return answer;
+    }
+}
